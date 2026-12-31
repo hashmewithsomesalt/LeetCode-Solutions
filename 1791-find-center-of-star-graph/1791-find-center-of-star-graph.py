@@ -1,5 +1,3 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        result = set.intersection(*map(set, edges))
-        answer = result.pop()
-        return answer
+        return edges[0][0] if edges[0][0] in edges[1] else edges[0][1]
